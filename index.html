@@ -653,7 +653,7 @@
                     System Architecture & Key Modules:<br>
                     Data Layer (data/): Stores raw support documentation (FAQs, manuals, policies), manages cleaned and chunked versions for embeddings, and separates raw data from processed outputs. <br>
                     Embedding Layer (embeddings/): Converts document chunks into vector embeddings and stores them in a vector database (such as ChromaDB or FAISS) to power semantic retrieval. <br>
-                    Retrieval Layer (retriever/): Executes similarity searches based on user queries, fetches top-$k$ relevant document chunks, and controls retrieval depth. <br>
+                    Retrieval Layer (retriever/): Executes similarity searches based on user queries, fetches top-k relevant document chunks, and controls retrieval depth. <br>
                     LLM Layer (llm/): Defines prompt templates, manages interactions with models (OpenAI, Gemini, or Claude), and produces context-backed final responses. <br>
                     RAG Pipeline (rag_pipeline/): Orchestrates the complete end-to-end flow (query intake, context retrieval, prompt construction, and response generation) alongside built-in fallback logic. <br>
                     Evaluation Module (evaluation/): Measures system accuracy, relevance, response latency, and hallucination rates while benchmarking against baseline LLM-only models. <br>
